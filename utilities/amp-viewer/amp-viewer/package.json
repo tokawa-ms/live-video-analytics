@@ -19,7 +19,7 @@
     "dependencies": {
         "@azure/arm-mediaservices": "^7.2.0",
         "@azure/cosmos": "^3.7.4",
-        "@azure/ms-rest-nodeauth": "^3.0.5",
+        "@azure/ms-rest-nodeauth": "^3.1.1",
         "@hapi/boom": "^9.1.0",
         "@hapi/hapi": "^19.1.1",
         "@hapi/inert": "^6.0.1",
