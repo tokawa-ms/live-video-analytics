@@ -19,16 +19,16 @@
     "dependencies": {
         "@azure/arm-mediaservices": "^7.2.0",
         "@azure/cosmos": "^3.7.4",
-        "@azure/ms-rest-nodeauth": "^3.0.5",
+        "@azure/ms-rest-nodeauth": "^3.1.1",
         "@hapi/boom": "^9.1.0",
-        "@hapi/hapi": "^19.1.1",
-        "@hapi/inert": "^6.0.1",
-        "@hapi/wreck": "^17.0.0",
+        "@hapi/hapi": "^21.4.14",
+        "@hapi/inert": "^7.1.1",
+        "@hapi/wreck": "^18.1.3",
         "fs-extra": "^9.0.1",
-        "nconf": "^0.10.0",
-        "query-string": "^6.13.1",
-        "spryly": "^2.0.8",
-        "uuid": "^7.0.3"
+        "nconf": "^0.11.4",
+        "query-string": "^10.0.0",
+        "spryly": "^3.0.2",
+        "uuid": "^14.0.0"
     },
     "devDependencies": {
         "@types/azure": "^0.9.20",
@@ -38,8 +38,8 @@
         "@types/lru-cache": "^5.1.0",
         "@types/nconf": "0.10.0",
         "@types/node": "^14.0.23",
-        "jest": "^26.1.0",
-        "ts-jest": "^26.1.2",
+        "jest": "^30.5.2",
+        "ts-jest": "^29.4.15",
         "tslint": "^5.20.1",
         "typescript": "^3.9.7"
     },
